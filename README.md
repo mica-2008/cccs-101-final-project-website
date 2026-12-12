@@ -1,8 +1,8 @@
-# CCCS 101 – Web-Based Portfolio
+# CCCS 101 – Web-Based E-Portfolio
 
 ## Project Description
 
-This Web-Based Portfolio is my final project for CCCS 101. It showcases my learning experiences, activities, projects, and reflections throughout the course as a BS Computer Science student.
+This Web-Based E-Portfolio is my final project for CCCS 101. It showcases my learning experiences, activities, projects, and reflections throughout the course as a BS Computer Science student.
 
 The website serves as a digital portfolio where I present my understanding of computing concepts, the applications of computing in different fields, and my personal growth as a student.
 
